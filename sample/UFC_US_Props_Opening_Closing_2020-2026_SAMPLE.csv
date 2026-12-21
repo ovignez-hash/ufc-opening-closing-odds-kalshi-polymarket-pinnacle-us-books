@@ -1,0 +1,910 @@
+﻿fight_id;event_date;event_name;fighter_1;fighter_2;book;market;selection;fighter_side;open_price;open_time;close_price;close_time
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Fight goes the distance;No;;;;-225;2020-05-06T00:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Fight goes the distance;Yes;;;;162;2020-05-06T00:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Draw;;;;5000;2020-05-06T00:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 1 by Decision;1;;;240;2020-05-09T14:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;140;2020-05-07T17:58:04Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 1 by Submission;1;;;320;2020-05-07T17:58:04Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 2 by Decision;2;;;850;2020-05-06T00:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;600;2020-05-06T00:58:05Z
+401219950;2020-05-09;UFC 249: Ferguson vs. Gaethje;Ryan Spann;Sam Alvey;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1500;2020-05-06T00:58:05Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Fight goes the distance;No;;;;-159;2020-07-11T23:59:27Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Fight goes the distance;Yes;;;;125;2020-07-11T23:59:27Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Draw;;;;5000;2020-07-07T02:58:55Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by Decision;1;;;175;2020-07-07T10:58:52Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;200;2020-07-09T05:59:02Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by Submission;1;;;900;2020-07-09T05:59:02Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by Decision;2;;;1100;2020-07-07T11:58:53Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;275;2020-07-09T05:59:02Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1700;2020-07-09T05:59:02Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Fight goes the distance;No;;;;-163;2020-07-12T01:58:25Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Fight goes the distance;Yes;;;;120;2020-07-12T01:58:25Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Draw;;;;5000;2020-07-08T14:58:28Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by Decision;1;;;163;2020-07-11T19:58:31Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by KO/TKO;1;;;210;2020-07-11T14:58:31Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by Submission;1;;;1200;2020-07-11T08:58:30Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by Decision;2;;;1000;2020-07-11T08:58:30Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by KO/TKO;2;;;280;2020-07-11T19:58:31Z
+401217336;2020-07-11;UFC 251: Usman vs. Masvidal;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by Submission;2;;;2000;2020-07-08T14:58:28Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Fight goes the distance;No;;;;145;2021-01-08T16:16:40Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Fight goes the distance;Yes;;;;-175;2021-01-08T16:16:40Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 1 by Decision;1;;;125;2021-01-08T16:16:40Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;450;2021-01-08T16:16:40Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1100;2021-01-08T16:16:40Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 2 by Decision;2;;;375;2021-01-08T16:16:39Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;340;2021-01-08T16:16:39Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1700;2021-01-08T16:16:39Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Fight goes the distance;No;;;;138;2021-01-09T10:43:27Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Fight goes the distance;Yes;;;;-188;2021-01-09T10:43:27Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Draw;;;;5000;2021-01-08T16:16:29Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 1 by Decision;1;;;125;2021-01-14T05:43:34Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 1 by KO/TKO;1;;;400;2021-01-14T07:43:32Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 1 by Submission;1;;;1200;2021-01-14T05:43:34Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 2 by Decision;2;;;300;2021-01-14T07:43:32Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 2 by KO/TKO;2;;;400;2021-01-14T07:43:32Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;Caesars;Method of victory;Fighter 2 by Submission;2;;;1400;2021-01-14T05:43:34Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Fight goes the distance;No;;;;130;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Fight goes the distance;Yes;;;;-177;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Draw;;;;5000;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 1 by Decision;1;;;130;2021-01-12T18:43:14Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;450;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1200;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 2 by Decision;2;;;333;2021-01-14T13:43:15Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;350;2021-01-12T18:43:14Z
+401262507;2021-01-16;UFC Fight Night: Holloway vs. Kattar;Max Holloway;Calvin Kattar;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1400;2021-01-12T18:43:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Fight goes the distance;No;;;;145;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Fight goes the distance;Yes;;;;-175;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Draw;;;;5000;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by Decision;1;;;-125;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;270;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1400;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by Decision;2;;;1100;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;460;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1900;2021-04-21T06:28:33Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Fight goes the distance;No;;;;125;2021-04-19T16:28:20Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Fight goes the distance;Yes;;;;-175;2021-04-19T16:28:20Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Draw;;;;4000;2021-04-24T14:28:22Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by Decision;1;;;-150;2021-04-24T14:28:22Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by KO/TKO;1;;;275;2021-04-23T10:28:21Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 1 by Submission;1;;;1400;2021-04-23T10:28:21Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by Decision;2;;;1000;2021-04-24T14:28:22Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by KO/TKO;2;;;400;2021-04-19T16:28:20Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;Caesars;Method of victory;Fighter 2 by Submission;2;;;2200;2021-04-19T16:28:20Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Fight goes the distance;No;;;;125;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Fight goes the distance;Yes;;;;-167;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Draw;;;;6600;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 1 by Decision;1;;;-148;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;275;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1400;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 2 by Decision;2;;;1200;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;450;2021-04-17T20:28:14Z
+401312701;2021-04-24;UFC 261: Usman vs. Masvidal 2;Kamaru Usman;Jorge Masvidal;DraftKings;Method of victory;Fighter 2 by Submission;2;;;2200;2021-04-17T20:28:14Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Fight goes the distance;No;;;;-385;2021-06-30T08:28:36Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Fight goes the distance;Yes;;;;300;2021-06-30T08:28:36Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Draw;;;;5000;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 1 by Decision;1;;;580;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;165;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 1 by Submission;1;;;650;2021-07-11T00:29:08Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 2 by Decision;2;;;750;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;140;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;BetMGM;Method of victory;Fighter 2 by Submission;2;;;2500;2021-06-18T11:29:47Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Fight goes the distance;No;;;;200;2021-07-11T02:28:36Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Fight goes the distance;Yes;;;;-275;2021-07-11T02:28:36Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Draw;;;;5000;2021-07-11T02:28:36Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 1 by Decision;1;;;500;2021-07-05T13:28:39Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 1 by KO/TKO;1;;;175;2021-07-05T13:28:39Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 1 by Submission;1;;;650;2021-07-05T13:28:39Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 2 by Decision;2;;;650;2021-07-05T13:28:39Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 2 by KO/TKO;2;;;138;2021-07-05T13:28:39Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;Caesars;Method of victory;Fighter 2 by Submission;2;;;2200;2021-06-18T11:28:37Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Fight goes the distance;No;;;;-400;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Fight goes the distance;Yes;;;;275;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Draw;;;;6600;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 1 by Decision;1;;;550;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;175;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 1 by Submission;1;;;700;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 2 by Decision;2;;;700;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;140;2021-06-26T08:28:23Z
+401320793;2021-07-10;UFC 264: Poirier vs. McGregor 3;Dustin Poirier;Conor McGregor;DraftKings;Method of victory;Fighter 2 by Submission;2;;;2000;2021-06-26T08:28:23Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Fight goes the distance;No;;;;160;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Fight goes the distance;Yes;;;;-225;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;How the fight ends;Decision;;;;-225;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;How the fight ends;KO/TKO/DQ;;;;200;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;How the fight ends;Submission;;;;800;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Draw;;;;5000;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 1 by Decision;1;;;100;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;325;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1400;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 2 by Decision;2;;;275;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;600;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetMGM;Method of victory;Fighter 2 by Submission;2;;;2000;2022-06-27T19:35:43Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Fight goes the distance;No;;;;160;2022-07-02T14:39:29Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Fight goes the distance;Yes;;;;-220;2022-07-02T14:39:29Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Draw;;;;5000;2022-06-23T20:35:54Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 1 by Decision;1;;;120;2022-07-02T09:12:44Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;350;2022-06-23T20:35:54Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 1 by Submission;1;;;1200;2022-07-02T01:36:58Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 2 by Decision;2;;;275;2022-06-29T14:30:12Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;550;2022-06-23T20:35:54Z;600;2022-06-29T14:30:12Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;BetRivers;Method of victory;Fighter 2 by Submission;2;;;2000;2022-06-29T14:30:12Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Fight goes the distance;No;;;;170;2022-07-02T22:50:32Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Fight goes the distance;Yes;;;;-210;2022-07-02T22:50:32Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Draw;;;;5000;2022-06-27T19:37:20Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 1 by Decision;1;;;120;2022-06-27T19:37:20Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;350;2022-06-27T19:37:20Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 1 by Submission;1;;;1200;2022-06-27T19:37:20Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 2 by Decision;2;;;275;2022-07-01T20:09:18Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;575;2022-07-01T20:09:18Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;Caesars;Method of victory;Fighter 2 by Submission;2;;;1700;2022-06-27T19:37:20Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Fight goes the distance;No;;;;150;2022-06-27T18:22:58Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Fight goes the distance;Yes;;;;-200;2022-06-27T18:22:58Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;How the fight ends;Decision;;;;-200;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;How the fight ends;Draw;;5000;2022-06-25T17:34:51Z;5000;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;How the fight ends;KO/TKO/DQ;;200;2022-06-25T17:34:51Z;200;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;How the fight ends;Submission;;;;800;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Draw;;;;5000;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 1 by Decision;1;;;120;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;330;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1400;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 2 by Decision;2;;;275;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;600;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;DraftKings;Method of victory;Fighter 2 by Submission;2;;;2000;2022-06-27T18:22:56Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Fight goes the distance;No;;130;2022-06-23T18:34:23Z;178;2022-07-01T19:12:22Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Fight goes the distance;Yes;;-182;2022-06-23T18:34:23Z;-235;2022-07-01T19:12:22Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;How the fight ends;Decision;;-195;2022-06-23T18:34:23Z;-240;2022-07-01T19:12:14Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;How the fight ends;KO/TKO;;200;2022-06-23T18:34:23Z;220;2022-07-01T19:12:14Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;How the fight ends;Submission;;700;2022-06-23T18:34:23Z;1100;2022-07-01T19:12:14Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Draw;;;;5000;2022-06-23T18:34:23Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 1 by Decision;1;135;2022-06-23T18:34:23Z;115;2022-07-02T20:20:05Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;390;2022-06-23T18:34:23Z;380;2022-06-29T00:21:08Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 1 by Submission;1;1000;2022-06-23T18:34:23Z;1500;2022-06-30T00:32:37Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 2 by Decision;2;320;2022-06-23T18:34:23Z;280;2022-07-01T19:12:23Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;550;2022-06-23T18:34:23Z;700;2022-07-01T19:12:23Z
+401408975;2022-07-02;UFC 276: Adesanya vs. Cannonier;Alexander Volkanovski;Max Holloway;FanDuel;Method of victory;Fighter 2 by Submission;2;1600;2022-06-23T18:34:23Z;2600;2022-07-01T19:12:23Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Fight goes the distance;No;;;;-450;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Fight goes the distance;Yes;;;;300;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;How the fight ends;Decision;;;;300;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;How the fight ends;KO/TKO/DQ;;;;175;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;How the fight ends;Submission;;;;-115;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Draw;;;;5000;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 1 by Decision;1;;;1100;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;550;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 1 by Submission;1;;;200;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 2 by Decision;2;;;400;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;300;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetMGM;Method of victory;Fighter 2 by Submission;2;;;200;2022-10-16T16:32:08Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Fight goes the distance;No;;;;-435;2022-10-22T17:07:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Fight goes the distance;Yes;;;;280;2022-10-22T17:07:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Draw;;;;3400;2022-10-22T16:34:46Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 1 by Decision;1;;;1400;2022-10-22T17:31:01Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;550;2022-09-30T16:32:15Z;575;2022-10-22T16:34:46Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 1 by Submission;1;;;300;2022-10-22T16:34:46Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 2 by Decision;2;;;400;2022-10-22T17:07:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;600;2022-09-30T16:32:16Z;500;2022-10-22T17:07:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;BetRivers;Method of victory;Fighter 2 by Submission;2;;;205;2022-10-22T17:07:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;DraftKings;How the fight ends;Decision;;;;300;2022-10-14T16:31:27Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;DraftKings;How the fight ends;Draw;;;;5000;2022-10-14T16:31:27Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;DraftKings;How the fight ends;KO/TKO/DQ;;;;175;2022-10-14T16:31:27Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;DraftKings;How the fight ends;Submission;;;;-115;2022-10-14T16:31:27Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Fight goes the distance;No;;;;-500;2022-10-22T12:31:35Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Fight goes the distance;Yes;;;;325;2022-10-22T12:31:35Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;How the fight ends;Decision;;;;325;2022-10-22T12:31:35Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;How the fight ends;KO/TKO;;;;205;2022-10-22T12:31:35Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;How the fight ends;Submission;;;;-124;2022-10-22T12:31:35Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Draw;;6600;2022-09-25T02:31:38Z;6600;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 1 by Decision;1;;;1200;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 1 by KO/TKO;1;;;540;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 1 by Submission;1;;;300;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 2 by Decision;2;;;425;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 2 by KO/TKO;2;;;450;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;Fanatics;Method of victory;Fighter 2 by Submission;2;;;210;2022-10-22T12:31:34Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Fight goes the distance;No;;-172;2022-09-23T15:31:20Z;-450;2022-10-22T05:36:19Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Fight goes the distance;Yes;;132;2022-09-23T15:31:20Z;320;2022-10-20T22:54:37Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;How the fight ends;Decision;;125;2022-09-23T15:31:20Z;320;2022-10-22T05:36:21Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;How the fight ends;KO/TKO;;280;2022-09-23T15:31:20Z;200;2022-10-22T05:36:21Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;How the fight ends;Submission;;150;2022-09-23T15:31:20Z;-120;2022-10-22T05:36:21Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 1 by Decision;1;1000;2022-09-23T15:31:20Z;1400;2022-10-22T10:59:56Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;420;2022-09-23T15:31:20Z;470;2022-10-22T10:59:56Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 1 by Submission;1;380;2022-09-23T15:31:20Z;340;2022-10-22T10:59:56Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 2 by Decision;2;170;2022-09-23T15:31:20Z;420;2022-10-22T10:59:56Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;1000;2022-09-23T15:31:20Z;500;2022-10-22T10:59:56Z
+401423650;2022-10-22;UFC 280: Oliveira vs. Makhachev;Charles Oliveira;Islam Makhachev;FanDuel;Method of victory;Fighter 2 by Submission;2;380;2022-09-23T15:31:20Z;200;2022-10-22T10:59:56Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Fight goes the distance;No;;;;110;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Fight goes the distance;Yes;;;;-150;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;How the fight ends;Decision;;;;-150;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;How the fight ends;KO/TKO/DQ;;;;125;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;How the fight ends;Submission;;;;900;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Draw;;;;5000;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 1 by Decision;1;;;100;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;450;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1400;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 2 by Decision;2;;;550;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;275;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetMGM;Method of victory;Fighter 2 by Submission;2;;;2500;2022-11-07T21:32:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Fight goes the distance;No;;112;2022-11-01T14:32:10Z;-110;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Fight goes the distance;Yes;;-150;2022-11-01T14:32:10Z;-120;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Draw;;3300;2022-11-04T17:32:46Z;2800;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 1 by Decision;1;120;2022-11-04T17:32:46Z;112;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;440;2022-11-04T17:32:46Z;350;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 1 by Submission;1;1700;2022-11-04T17:32:46Z;1500;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 2 by Decision;2;550;2022-11-04T17:32:46Z;850;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;240;2022-11-04T17:32:46Z;270;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;BetRivers;Method of victory;Fighter 2 by Submission;2;2800;2022-11-04T17:32:46Z;2400;2022-11-13T01:35:17Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;DraftKings;How the fight ends;Decision;;;;-150;2022-11-05T19:31:35Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;DraftKings;How the fight ends;Draw;;;;5000;2022-11-05T19:31:35Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;DraftKings;How the fight ends;KO/TKO/DQ;;;;140;2022-11-05T19:31:35Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;DraftKings;How the fight ends;Submission;;;;900;2022-11-05T19:31:35Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Fight goes the distance;No;;;;-118;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Fight goes the distance;Yes;;;;-114;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;How the fight ends;Decision;;;;-114;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;How the fight ends;KO/TKO;;;;122;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;How the fight ends;Submission;;;;800;2022-11-09T21:31:43Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Draw;;;;6600;2022-11-09T21:31:43Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 1 by Decision;1;;;-102;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 1 by KO/TKO;1;;;310;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 1 by Submission;1;;;1300;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 2 by Decision;2;;;950;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 2 by KO/TKO;2;;;350;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;Fanatics;Method of victory;Fighter 2 by Submission;2;;;2800;2022-11-12T20:44:03Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Fight goes the distance;No;;;;-110;2022-11-13T02:58:45Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Fight goes the distance;Yes;;;;-118;2022-11-13T02:58:45Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;How the fight ends;Decision;;;;-130;2022-11-13T02:58:29Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;How the fight ends;KO/TKO;;135;2022-11-07T00:31:19Z;110;2022-11-13T02:58:29Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;How the fight ends;Submission;;;;1100;2022-11-07T00:31:40Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Draw;;;;5000;2022-11-10T21:31:21Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 1 by Decision;1;;;115;2022-11-13T02:58:37Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;460;2022-11-07T00:31:18Z;310;2022-11-12T19:58:29Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 1 by Submission;1;;;1400;2022-11-13T02:58:37Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 2 by Decision;2;;;850;2022-11-13T02:58:37Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;280;2022-11-07T00:31:18Z;320;2022-11-13T02:58:37Z
+401465975;2022-11-12;UFC 281: Adesanya vs. Pereira;Israel Adesanya;Alex Pereira;FanDuel;Method of victory;Fighter 2 by Submission;2;;;2900;2022-11-12T15:48:23Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Fight goes the distance;No;;;;-215;2023-02-12T01:37:54Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Fight goes the distance;Yes;;;;155;2023-02-12T01:37:54Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Draw;;;;3500;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 1 by Decision;1;;;270;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;430;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 1 by Submission;1;;;143;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 2 by Decision;2;;;650;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;800;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;BetRivers;Method of victory;Fighter 2 by Submission;2;;;2200;2023-02-12T01:37:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Fight goes the distance;No;;;;-185;2023-02-12T01:24:41Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Fight goes the distance;Yes;;;;130;2023-02-11T21:31:24Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;How the fight ends;Decision;;;;130;2023-02-10T13:46:53Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;How the fight ends;Draw;;5000;2023-02-03T22:31:43Z;5000;2023-02-10T21:30:40Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;How the fight ends;KO/TKO/DQ;;250;2023-02-03T22:31:43Z;250;2023-02-09T21:30:31Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;How the fight ends;Submission;;;;130;2023-02-11T14:20:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Draw;;;;5000;2023-02-10T21:30:40Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 1 by Decision;1;;;215;2023-02-10T13:46:53Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;400;2023-02-03T22:31:43Z;400;2023-02-10T21:30:40Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 1 by Submission;1;;;140;2023-02-11T14:20:56Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 2 by Decision;2;;;600;2023-02-10T13:46:53Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;900;2023-02-03T22:31:43Z;850;2023-02-10T21:30:40Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;DraftKings;Method of victory;Fighter 2 by Submission;2;;;2500;2023-02-10T21:30:40Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Fight goes the distance;No;;-230;2023-01-31T18:31:27Z;-225;2023-02-11T22:18:28Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Fight goes the distance;Yes;;170;2023-01-31T18:31:27Z;176;2023-02-11T22:18:28Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;How the fight ends;Decision;;160;2023-01-31T18:31:27Z;170;2023-02-11T22:18:30Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;How the fight ends;KO/TKO;;280;2023-01-31T18:31:27Z;280;2023-02-11T22:18:30Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;How the fight ends;Submission;;115;2023-01-31T18:31:27Z;110;2023-02-11T22:18:30Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Draw;;5000;2023-01-31T18:31:27Z;4700;2023-02-11T21:07:19Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 1 by Decision;1;320;2023-01-31T18:31:27Z;260;2023-02-11T16:59:02Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;450;2023-01-31T18:31:27Z;500;2023-02-08T00:52:30Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 1 by Submission;1;135;2023-01-31T18:31:27Z;130;2023-02-11T16:59:02Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 2 by Decision;2;500;2023-01-31T18:31:27Z;600;2023-02-11T16:59:02Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;900;2023-01-31T18:31:27Z;700;2023-02-11T22:18:48Z
+401498612;2023-02-11;UFC 284: Makhachev vs. Volkanovski;Islam Makhachev;Alexander Volkanovski;FanDuel;Method of victory;Fighter 2 by Submission;2;2000;2023-01-31T18:31:27Z;2900;2023-02-11T21:56:40Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Fight goes the distance;No;;;;-185;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Fight goes the distance;Yes;;;;140;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;How the fight ends;Decision;;;;140;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;How the fight ends;KO/TKO/DQ;;;;150;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;How the fight ends;Submission;;;;200;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Draw;;;;5000;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 1 by Decision;1;;;200;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;175;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 1 by Submission;1;;;225;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 2 by Decision;2;;;800;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;1400;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1800;2023-02-28T18:32:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Fight goes the distance;No;;-150;2023-01-31T18:32:48Z;-162;2023-03-04T21:35:21Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Fight goes the distance;Yes;;112;2023-01-31T18:32:48Z;120;2023-03-04T21:35:21Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Draw;;;;2900;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 1 by Decision;1;;;170;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;215;2023-02-28T13:32:13Z;220;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 1 by Submission;1;;;255;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 2 by Decision;2;;;950;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;1400;2023-02-28T13:32:13Z;1800;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;BetRivers;Method of victory;Fighter 2 by Submission;2;;;2500;2023-03-04T21:35:29Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Fight goes the distance;No;;;;-175;2023-03-03T21:31:17Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Fight goes the distance;Yes;;;;130;2023-03-03T21:31:17Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;How the fight ends;Decision;;;;130;2023-03-01T17:00:53Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;How the fight ends;Draw;;5000;2023-02-28T15:31:27Z;5000;2023-02-28T15:31:50Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;How the fight ends;KO/TKO/DQ;;150;2023-02-28T15:31:27Z;165;2023-03-02T14:18:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;How the fight ends;Submission;;;;215;2023-03-02T14:18:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Draw;;;;5000;2023-02-28T15:31:50Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 1 by Decision;1;;;165;2023-03-04T14:33:24Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;175;2023-03-04T09:30:30Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 1 by Submission;1;;;225;2023-03-04T09:30:30Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 2 by Decision;2;;;1000;2023-03-04T14:33:48Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;2000;2023-03-04T14:33:48Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;DraftKings;Method of victory;Fighter 2 by Submission;2;;;2500;2023-03-02T14:18:27Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Fight goes the distance;No;;;;-180;2023-03-04T22:05:19Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Fight goes the distance;Yes;;;;140;2023-03-04T22:05:19Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;How the fight ends;Decision;;135;2023-02-28T00:31:18Z;135;2023-03-03T00:28:05Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;How the fight ends;KO/TKO;;175;2023-02-28T00:31:18Z;170;2023-03-03T00:28:05Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;How the fight ends;Submission;;210;2023-02-28T00:31:18Z;220;2023-03-03T00:28:05Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Draw;;5000;2023-02-28T00:31:18Z;5000;2023-02-28T00:31:35Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 1 by Decision;1;200;2023-02-28T00:31:18Z;195;2023-03-04T21:14:30Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;230;2023-02-28T00:31:18Z;220;2023-03-04T21:14:56Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 1 by Submission;1;260;2023-02-28T00:31:18Z;240;2023-03-04T21:14:30Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 2 by Decision;2;850;2023-02-28T00:31:18Z;1000;2023-03-04T21:14:56Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;1200;2023-02-28T00:31:18Z;1400;2023-03-04T21:14:56Z
+401525106;2023-03-04;UFC 285: Jones vs. Gane;Valentina Shevchenko;Alexa Grasso;FanDuel;Method of victory;Fighter 2 by Submission;2;1600;2023-02-28T00:31:18Z;2000;2023-03-02T15:44:26Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Fight goes the distance;No;;;;120;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Fight goes the distance;Yes;;;;-162;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Draw;;;;3400;2023-03-18T04:13:39Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 1 by Decision;1;;;460;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;525;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 1 by Submission;1;;;1800;2023-03-18T04:13:39Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 2 by Decision;2;;;115;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;300;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;BetRivers;Method of victory;Fighter 2 by Submission;2;;;1700;2023-03-18T21:15:38Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Fight goes the distance;No;;;;130;2023-03-18T20:32:39Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Fight goes the distance;Yes;;;;-175;2023-03-18T20:32:39Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;How the fight ends;Decision;;;;-175;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;How the fight ends;Draw;;5000;2023-03-14T15:31:34Z;5000;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;How the fight ends;KO/TKO/DQ;;165;2023-03-14T15:31:34Z;180;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;How the fight ends;Submission;;;;700;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Draw;;;;5000;2023-03-18T00:32:15Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 1 by Decision;1;;;550;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;500;2023-03-14T15:31:34Z;450;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1400;2023-03-18T00:32:14Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 2 by Decision;2;;;-115;2023-03-18T00:32:15Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;275;2023-03-14T15:31:34Z;350;2023-03-18T00:32:15Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1400;2023-03-18T00:32:15Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Fight goes the distance;No;;140;2023-03-08T13:31:21Z;122;2023-03-18T20:11:36Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Fight goes the distance;Yes;;-180;2023-03-08T13:31:21Z;-156;2023-03-18T20:11:36Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;How the fight ends;Decision;;-190;2023-03-08T13:31:21Z;-170;2023-03-18T20:11:35Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;How the fight ends;KO/TKO;;170;2023-03-08T13:31:21Z;180;2023-03-18T20:11:35Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;How the fight ends;Submission;;1300;2023-03-08T13:31:21Z;800;2023-03-18T20:11:35Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Draw;;5000;2023-03-08T13:31:21Z;5000;2023-03-18T16:30:54Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 1 by Decision;1;460;2023-03-08T13:31:21Z;500;2023-03-18T21:02:16Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;500;2023-03-08T13:31:21Z;550;2023-03-18T19:31:23Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 1 by Submission;1;2000;2023-03-08T13:31:21Z;1600;2023-03-18T20:11:36Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 2 by Decision;2;100;2023-03-08T13:31:21Z;105;2023-03-18T21:02:16Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;340;2023-03-08T13:31:21Z;330;2023-03-18T20:11:36Z
+401520085;2023-03-18;UFC 286: Edwards vs. Usman 3;Leon Edwards;Kamaru Usman;FanDuel;Method of victory;Fighter 2 by Submission;2;2600;2023-03-08T13:31:21Z;1200;2023-03-18T20:11:36Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Fight goes the distance;No;;;;-500;2024-05-21T18:34:08Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Fight goes the distance;Yes;;;;300;2024-05-21T18:33:56Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;How the fight ends;Decision;;;;300;2024-05-21T18:33:55Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;How the fight ends;KO/TKO/DQ;;;;150;2024-05-21T18:34:04Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;How the fight ends;Submission;;;;100;2024-05-21T18:33:59Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Draw;;;;5000;2024-05-21T18:34:01Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 1 by Decision;1;;;400;2024-05-21T18:34:03Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;225;2024-05-21T18:34:01Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 1 by Submission;1;;;100;2024-05-21T18:34:09Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 2 by Decision;2;;;1600;2024-05-21T18:33:55Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;650;2024-05-21T18:34:00Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetMGM;Method of victory;Fighter 2 by Submission;2;;;2000;2024-05-21T18:34:07Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Fight goes the distance;No;;;;-530;2024-05-30T12:47:39Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Fight goes the distance;Yes;;;;330;2024-05-30T12:47:39Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Draw;;;;3300;2024-05-29T10:22:33Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 1 by Decision;1;;;475;2024-06-01T15:38:53Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;350;2024-05-31T11:44:05Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 1 by Submission;1;;;-110;2024-06-01T15:38:53Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 2 by Decision;2;;;1400;2024-06-01T15:38:53Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;650;2024-05-31T11:44:05Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;BetRivers;Method of victory;Fighter 2 by Submission;2;;;1800;2024-06-01T15:38:53Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;Caesars;Fight goes the distance;No;;;;-550;2024-06-01T23:34:34Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;Caesars;Fight goes the distance;Yes;;;;350;2024-06-01T23:34:34Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;Caesars;Method of victory;Draw;;;;6000;2024-06-01T20:36:00Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Fight goes the distance;No;;-450;2024-05-04T22:31:41Z;-700;2024-05-31T13:11:32Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Fight goes the distance;Yes;;300;2024-05-04T22:31:41Z;400;2024-05-31T13:11:32Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;How the fight ends;Decision;;300;2024-05-04T22:31:42Z;400;2024-05-31T13:13:25Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;How the fight ends;Draw;;5000;2024-05-04T22:31:42Z;5000;2024-05-25T00:34:45Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;How the fight ends;KO/TKO/DQ;;150;2024-05-04T22:31:42Z;175;2024-05-28T17:59:18Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;How the fight ends;Submission;;100;2024-05-04T22:31:42Z;-150;2024-05-31T13:13:25Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Draw;;5000;2024-05-04T22:31:42Z;5000;2024-05-25T00:34:45Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 1 by Decision;1;400;2024-05-04T22:31:42Z;550;2024-05-31T13:11:32Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;225;2024-05-04T22:31:41Z;275;2024-05-28T17:57:21Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 1 by Submission;1;110;2024-05-04T22:31:41Z;-135;2024-05-31T13:11:32Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 2 by Decision;2;1600;2024-05-04T22:31:42Z;1800;2024-05-30T14:00:06Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;650;2024-05-04T22:31:41Z;650;2024-06-01T19:15:09Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;DraftKings;Method of victory;Fighter 2 by Submission;2;2200;2024-05-04T22:31:42Z;2200;2024-05-29T10:03:13Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Fight goes the distance;No;;;;-800;2024-06-02T00:31:38Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Fight goes the distance;Yes;;;;480;2024-06-02T02:16:21Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;How the fight ends;Decision;;;;470;2024-06-02T00:31:26Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;How the fight ends;KO/TKO;;160;2024-05-09T18:31:28Z;180;2024-06-02T02:51:33Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;How the fight ends;Submission;;;;-140;2024-06-02T02:51:33Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Draw;;;;5000;2024-06-02T00:31:43Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 1 by Decision;1;;;550;2024-06-02T00:31:43Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;270;2024-05-09T18:31:28Z;340;2024-06-02T02:51:37Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 1 by Submission;1;;;-115;2024-06-02T02:51:37Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 2 by Decision;2;;;2000;2024-06-02T00:31:43Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;650;2024-05-09T18:31:29Z;550;2024-06-02T00:31:43Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;FanDuel;Method of victory;Fighter 2 by Submission;2;;;2000;2024-06-02T00:31:43Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Fight goes the distance;No;;;;-600;2024-05-29T18:48:59Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Fight goes the distance;Yes;;;;375;2024-05-29T18:48:59Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Draw;;;;10000;2024-05-28T15:42:52Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 1 by Decision;1;;;550;2024-05-29T18:43:07Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;300;2024-06-02T03:18:39Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 1 by Submission;1;;;-125;2024-06-02T03:28:27Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 2 by Decision;2;;;1800;2024-06-02T03:28:27Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;600;2024-05-31T15:00:22Z
+401652641;2024-06-01;UFC 302: Makhachev vs. Poirier;Islam Makhachev;Dustin Poirier;theScore;Method of victory;Fighter 2 by Submission;2;;;1500;2024-06-02T03:18:39Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Fight goes the distance;No;;;;140;2024-07-23T18:33:36Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Fight goes the distance;Yes;;;;-200;2024-07-23T18:33:34Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;How the fight ends;Decision;;;;-200;2024-07-23T18:33:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;How the fight ends;KO/TKO/DQ;;;;200;2024-07-23T18:33:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;How the fight ends;Submission;;;;700;2024-07-23T18:33:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Draw;;;;5000;2024-07-23T18:33:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 1 by Decision;1;;;100;2024-07-23T18:33:35Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;275;2024-07-23T18:33:36Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1200;2024-07-23T18:33:36Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 2 by Decision;2;;;350;2024-07-23T18:33:33Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;1000;2024-07-23T18:33:33Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1400;2024-07-23T18:33:42Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Fight goes the distance;No;;;;138;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Fight goes the distance;Yes;;;;-186;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Draw;;;;3300;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 1 by Decision;1;;;110;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;290;2024-07-20T17:33:03Z;265;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 1 by Submission;1;;;1500;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 2 by Decision;2;;;400;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;650;2024-07-20T17:33:04Z;800;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;BetRivers;Method of victory;Fighter 2 by Submission;2;;;2000;2024-07-27T15:48:07Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;Caesars;Fight goes the distance;No;;;;145;2024-07-27T20:37:25Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;Caesars;Fight goes the distance;Yes;;;;-190;2024-07-27T20:37:25Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;Caesars;Method of victory;Draw;;;;6000;2024-07-27T20:37:25Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Fight goes the distance;No;;;;140;2024-07-27T17:53:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Fight goes the distance;Yes;;;;-185;2024-07-27T17:53:37Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;How the fight ends;Decision;;;;-185;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;How the fight ends;Draw;;;;5000;2024-07-23T12:31:34Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;How the fight ends;KO/TKO/DQ;;215;2024-07-23T12:31:34Z;185;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;How the fight ends;Submission;;;;750;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Draw;;;;5000;2024-07-23T12:31:34Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 1 by Decision;1;;;110;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;250;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1400;2024-07-23T12:31:33Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 2 by Decision;2;;;350;2024-07-23T12:31:33Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;1100;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1600;2024-07-27T17:55:45Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Fight goes the distance;No;;136;2024-06-27T14:31:28Z;142;2024-07-28T02:58:51Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Fight goes the distance;Yes;;-174;2024-06-27T14:31:28Z;-182;2024-07-28T02:03:17Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;How the fight ends;Decision;;-185;2024-06-27T14:31:27Z;-195;2024-07-28T02:03:15Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;How the fight ends;KO/TKO;;185;2024-06-27T14:31:27Z;195;2024-07-28T02:58:41Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;How the fight ends;Submission;;1000;2024-06-27T14:31:27Z;950;2024-07-28T02:58:41Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Draw;;5000;2024-06-27T14:31:28Z;5000;2024-07-28T00:31:31Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 1 by Decision;1;140;2024-06-27T14:31:27Z;125;2024-07-28T01:53:51Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;330;2024-06-27T14:31:28Z;280;2024-07-28T02:58:42Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 1 by Submission;1;1400;2024-06-27T14:31:28Z;1600;2024-07-28T02:58:42Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 2 by Decision;2;320;2024-06-27T14:31:27Z;340;2024-07-28T00:31:31Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;600;2024-06-27T14:31:28Z;950;2024-07-28T02:03:09Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;FanDuel;Method of victory;Fighter 2 by Submission;2;2000;2024-06-27T14:31:28Z;1700;2024-07-28T02:58:42Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Fight goes the distance;No;;;;150;2024-07-25T22:08:57Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Fight goes the distance;Yes;;;;-190;2024-07-25T22:08:57Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Draw;;;;10000;2024-07-23T22:32:51Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 1 by Decision;1;;;110;2024-07-26T16:46:35Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;250;2024-07-27T15:46:22Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 1 by Submission;1;;;1300;2024-07-27T15:46:22Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 2 by Decision;2;;;350;2024-07-27T15:46:22Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;900;2024-07-25T00:00:25Z
+401656356;2024-07-27;UFC 304: Edwards vs. Muhammad 2;Leon Edwards;Belal Muhammad;theScore;Method of victory;Fighter 2 by Submission;2;;;1500;2024-07-26T16:46:35Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Fight goes the distance;No;;;;130;2024-09-11T18:36:16Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Fight goes the distance;Yes;;;;-175;2024-09-11T18:36:13Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;How the fight ends;Decision;;;;-175;2024-09-11T18:36:07Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;How the fight ends;KO/TKO/DQ;;;;400;2024-09-11T18:36:02Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;How the fight ends;Submission;;;;250;2024-09-11T18:36:02Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Draw;;;;5000;2024-09-11T18:36:12Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 1 by Decision;1;;;200;2024-09-11T18:36:11Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;700;2024-09-11T18:36:09Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 1 by Submission;1;;;350;2024-09-11T18:36:14Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 2 by Decision;2;;;175;2024-09-11T18:36:13Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;800;2024-09-11T18:36:06Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1000;2024-09-11T18:36:06Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Fight goes the distance;No;;117;2024-09-07T16:31:27Z;155;2024-09-14T16:34:55Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Fight goes the distance;Yes;;-155;2024-09-07T16:31:27Z;-215;2024-09-14T16:34:55Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Draw;;3400;2024-09-07T16:31:27Z;3300;2024-09-15T00:46:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 1 by Decision;1;190;2024-09-07T16:31:27Z;155;2024-09-15T00:46:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 1 by KO/TKO/DQ;1;850;2024-09-07T16:31:27Z;950;2024-09-15T00:46:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 1 by Submission;1;575;2024-09-07T16:31:27Z;600;2024-09-14T07:20:11Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 2 by Decision;2;245;2024-09-07T16:31:28Z;215;2024-09-15T02:22:56Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 2 by KO/TKO/DQ;2;440;2024-09-07T16:31:28Z;575;2024-09-15T02:22:56Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;BetRivers;Method of victory;Fighter 2 by Submission;2;950;2024-09-07T16:31:28Z;1150;2024-09-14T16:34:55Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;Caesars;Fight goes the distance;No;;;;160;2024-09-14T00:17:58Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;Caesars;Fight goes the distance;Yes;;;;-210;2024-09-14T00:17:58Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;Caesars;Method of victory;Draw;;;;5500;2024-09-13T12:37:41Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Fight goes the distance;No;;;;165;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Fight goes the distance;Yes;;;;-225;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;How the fight ends;Decision;;-175;2024-09-11T10:31:31Z;-225;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;How the fight ends;Draw;;5000;2024-09-11T10:31:31Z;5000;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;How the fight ends;KO/TKO/DQ;;400;2024-09-11T10:31:31Z;450;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;How the fight ends;Submission;;250;2024-09-11T10:31:31Z;300;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Draw;;;;5000;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 1 by Decision;1;;;165;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;900;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 1 by Submission;1;;;450;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 2 by Decision;2;;;165;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;1000;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1100;2024-09-14T20:36:57Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Fight goes the distance;No;;;;164;2024-09-15T00:33:12Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Fight goes the distance;Yes;;;;-215;2024-09-15T00:33:12Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;How the fight ends;Decision;;;;-220;2024-09-15T00:33:15Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;How the fight ends;KO/TKO;;450;2024-09-11T11:31:25Z;500;2024-09-15T00:33:15Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;How the fight ends;Submission;;;;320;2024-09-15T00:33:15Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Draw;;;;5000;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 1 by Decision;1;;;185;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 1 by KO/TKO;1;800;2024-09-11T11:31:26Z;900;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 1 by Submission;1;;;450;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 2 by Decision;2;;;185;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 2 by KO/TKO;2;900;2024-09-11T11:31:27Z;1000;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;FanDuel;Method of victory;Fighter 2 by Submission;2;;;1200;2024-09-15T00:33:10Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Fight goes the distance;No;;;;170;2024-09-14T21:19:38Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Fight goes the distance;Yes;;;;-220;2024-09-14T21:19:38Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Draw;;;;10000;2024-09-13T08:07:40Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 1 by Decision;1;;;170;2024-09-14T17:08:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;900;2024-09-14T17:08:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 1 by Submission;1;;;400;2024-09-13T08:07:40Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 2 by Decision;2;;;175;2024-09-14T17:08:17Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;900;2024-09-13T08:07:40Z
+401698904;2024-09-14;UFC 306 – Riyadh Season Noche UFC: O’Malley vs. Dvalishvili;Alexa Grasso;Valentina Shevchenko;theScore;Method of victory;Fighter 2 by Submission;2;;;1100;2024-09-14T17:08:17Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;Fight goes the distance;No;;;;-295;2025-07-26T20:21:14Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;Fight goes the distance;Yes;;;;200;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;How the fight ends;Decision;;;;200;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;How the fight ends;Submission;;;;250;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;125;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;900;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetRivers;Fight goes the distance;No;;-278;2025-07-21T23:27:49Z;-278;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;BetRivers;Fight goes the distance;Yes;;190;2025-07-21T23:27:49Z;190;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;Caesars;Fight goes the distance;No;;;;-280;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;Caesars;Fight goes the distance;Yes;;;;210;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;Caesars;Method of victory;Draw;;;;6000;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;Caesars;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;300;2025-07-26T20:22:31Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;Caesars;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;700;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Fight goes the distance;No;;;;-290;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Fight goes the distance;Yes;;;;200;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Draw;;5000;2025-07-23T15:02:02Z;5000;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 1 by Decision;1;300;2025-07-23T15:02:02Z;300;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;150;2025-07-23T15:02:02Z;150;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 1 by Submission;1;2000;2025-07-23T15:02:02Z;2000;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 2 by Decision;2;900;2025-07-23T15:02:02Z;900;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;550;2025-07-23T15:02:02Z;550;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;DraftKings;Method of victory;Fighter 2 by Submission;2;300;2025-07-23T15:02:02Z;300;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;Fight goes the distance;No;;;;-260;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;Fight goes the distance;Yes;;;;194;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;How the fight ends;Decision;;185;2025-07-23T15:24:15Z;185;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;How the fight ends;Submission;;260;2025-07-23T15:24:15Z;260;2025-07-26T20:22:32Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;Method of victory;Draw;;;;5000;2025-07-26T20:21:13Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;1800;2025-07-26T20:22:35Z
+401765007;2025-07-26;UFC Fight Night: Whittaker vs. de Ridder;Robert Whittaker;Reinier de Ridder;FanDuel;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;320;2025-07-26T20:22:32Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;Fight goes the distance;No;;;;-475;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;Fight goes the distance;Yes;;;;300;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;How the fight ends;Decision;;;;300;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;How the fight ends;Submission;;;;900;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;Method of victory;Fighter 1 to win;1;;;-170;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetMGM;Method of victory;Fighter 2 to win;2;;;300;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetRivers;Fight goes the distance;No;;;;-400;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;BetRivers;Fight goes the distance;Yes;;;;280;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Caesars;Fight goes the distance;No;;;;-420;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Caesars;Fight goes the distance;Yes;;;;275;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Caesars;Method of victory;Draw;;;;6000;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Caesars;Method of victory;Fighter 1 to win;1;;;450;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Caesars;Method of victory;Fighter 2 to win;2;;;650;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;DraftKings;Fight goes the distance;No;;;;-475;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;DraftKings;Fight goes the distance;Yes;;;;275;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Fight goes the distance;No;;-400;2025-09-23T12:09:03Z;-400;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Fight goes the distance;Yes;;280;2025-09-23T12:09:03Z;280;2025-09-28T03:40:05Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;How the fight ends;Decision;;260;2025-09-23T12:09:03Z;270;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;How the fight ends;Submission;;1000;2025-09-23T12:09:03Z;1000;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Draw;;5000;2025-09-23T12:09:03Z;5000;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 1 by Decision;1;500;2025-09-23T12:09:03Z;500;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 1 by Submission;1;1900;2025-09-23T12:09:03Z;1900;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 1 to win;1;-125;2025-09-23T12:09:03Z;-125;2025-09-28T03:42:34Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 2 by Decision;2;700;2025-09-23T12:09:03Z;750;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 2 by Submission;2;1700;2025-09-23T12:09:03Z;1700;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;FanDuel;Method of victory;Fighter 2 to win;2;410;2025-09-23T12:09:03Z;410;2025-09-28T03:40:04Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight goes to decision;No;;-395;2025-09-26T16:02:46Z;-379;2025-09-26T16:07:26Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight goes to decision;Yes;;300;2025-09-26T16:02:46Z;304;2025-09-26T16:07:26Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight starts round 2;No;;;;210;2025-09-26T16:02:46Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight starts round 2;Yes;;;;-253;2025-09-26T16:02:46Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight starts round 3;No;;;;-103;2025-09-26T16:02:46Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fight starts round 3;Yes;;;;-113;2025-09-26T16:02:46Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by KO/TKO;No;1;;;113;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by KO/TKO;Yes;1;;;-132;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by decision;No;1;;;-763;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by decision;Yes;1;;;546;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by submission;No;1;;;-4167;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win by submission;Yes;1;;;1505;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win inside the distance;No;1;;;121;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 1 to win inside the distance;Yes;1;;;-142;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by KO/TKO;No;2;;;-450;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by KO/TKO;Yes;2;;;354;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by decision;No;2;;;-1075;2025-09-26T16:02:30Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by decision;Yes;2;;;707;2025-09-26T16:02:30Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by submission;No;2;;;-5000;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win by submission;Yes;2;;;1601;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win inside the distance;No;2;;;-379;2025-09-26T16:02:38Z
+401801745;2025-09-27;UFC Fight Night: Ulberg vs. Reyes;Carlos Ulberg;Dominick Reyes;Pinnacle;Fighter 2 to win inside the distance;Yes;2;;;304;2025-09-26T16:02:38Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;Fight goes the distance;No;;;;-800;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;Fight goes the distance;Yes;;;;450;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;How the fight ends;Decision;;;;450;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;How the fight ends;Submission;;;;600;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;Method of victory;Fighter 1 to win;1;;;900;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetMGM;Method of victory;Fighter 2 to win;2;;;175;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetRivers;Fight goes the distance;No;;-770;2025-10-27T21:31:49Z;-670;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;BetRivers;Fight goes the distance;Yes;;500;2025-10-27T21:31:49Z;430;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Caesars;Fight goes the distance;No;;;;-750;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Caesars;Fight goes the distance;Yes;;;;450;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Caesars;Method of victory;Draw;;;;6000;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Caesars;Method of victory;Fighter 1 to win;1;;;1800;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Caesars;Method of victory;Fighter 2 to win;2;;;750;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;DraftKings;Fight goes the distance;No;;;;-750;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;DraftKings;Fight goes the distance;Yes;;;;450;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Fight goes the distance;No;;;;-800;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Fight goes the distance;Yes;;;;480;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;How the fight ends;Decision;;430;2025-10-28T08:42:07Z;470;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;How the fight ends;Submission;;700;2025-10-28T08:42:07Z;650;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Draw;;5000;2025-10-28T08:42:07Z;5000;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 1 by Decision;1;900;2025-10-28T08:42:07Z;1100;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 1 by Submission;1;2000;2025-10-28T08:42:07Z;2000;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 1 to win;1;110;2025-10-28T08:42:07Z;100;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 2 by Decision;2;900;2025-10-28T08:42:07Z;850;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 2 by Submission;2;850;2025-10-28T08:42:07Z;850;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;FanDuel;Method of victory;Fighter 2 to win;2;210;2025-10-28T08:42:07Z;220;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Hard Rock;Fight goes the distance;No;;;;-650;2025-11-02T00:40:10Z
+401827955;2025-11-01;UFC Fight Night: Garcia vs. Onama;Steve Garcia;David Onama;Hard Rock;Fight goes the distance;Yes;;;;425;2025-11-02T00:40:10Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Fight goes the distance;No;;-305;2026-05-18T10:17:48Z;-530;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Fight goes the distance;Yes;;220;2026-05-18T10:17:48Z;350;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;How the fight ends;Decision;;;;380;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;How the fight ends;KO/TKO/DQ;;;;-560;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;How the fight ends;Submission;;;;900;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Draw;;;;3300;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 1 by Decision;1;;;1150;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 1 by Submission;1;;;2500;2026-07-12T02:21:10Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 1 to win;1;;;360;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 2 by Decision;2;;;525;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 2 by Submission;2;;;1200;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;BetRivers;Method of victory;Fighter 2 to win;2;;;-155;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Fight goes the distance;No;;;;-550;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Fight goes the distance;Yes;;;;350;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;How the fight ends;Decision;;;;350;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;How the fight ends;Draw;;6000;2026-07-06T22:10:21Z;6000;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;How the fight ends;KO/TKO/DQ;;;;-460;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;How the fight ends;Submission;;;;675;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Method of victory;Draw;;;;6000;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Method of victory;Fighter 1 by Submission;1;;;1500;2026-07-12T03:40:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Method of victory;Fighter 1 to win;1;;;270;2026-07-12T03:40:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Method of victory;Fighter 2 by Submission;2;;;800;2026-07-12T03:39:30Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Caesars;Method of victory;Fighter 2 to win;2;;;500;2026-07-12T03:40:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Fight goes the distance;No;;;;-550;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Fight goes the distance;Yes;;;;350;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 1 by Decision;1;;;1400;2026-07-12T02:21:00Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;350;2026-07-12T02:20:24Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 1 by Submission;1;;;3000;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 2 by Decision;2;;;500;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;-135;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;DraftKings;Method of victory;Fighter 2 by Submission;2;;;800;2026-07-12T02:20:51Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Fight goes the distance;No;;;;-550;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Fight goes the distance;Yes;;;;340;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;How the fight ends;Decision;;360;2026-05-18T11:37:06Z;330;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;How the fight ends;KO/TKO/DQ;;-300;2026-05-18T11:37:06Z;-280;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;How the fight ends;Submission;;800;2026-05-18T11:37:06Z;800;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Draw;;5000;2026-05-18T11:37:06Z;5000;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 1 by Decision;1;1700;2026-05-18T11:37:06Z;1800;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 1 by KO/TKO/DQ;1;470;2026-05-18T11:37:06Z;380;2026-07-12T02:20:38Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 1 by Submission;1;2200;2026-05-18T11:37:06Z;3300;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 2 by Decision;2;490;2026-05-18T11:37:06Z;470;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 2 by KO/TKO/DQ;2;-155;2026-05-18T11:37:06Z;-135;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;FanDuel;Method of victory;Fighter 2 by Submission;2;1000;2026-05-18T11:37:06Z;1000;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Hard Rock;Fight goes the distance;No;;;;-525;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Hard Rock;Fight goes the distance;Yes;;;;350;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Hard Rock;Method of victory;Draw;;;;3000;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Fight goes the distance;No;;;;-376;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Fight goes the distance;Yes;;;;355;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;How the fight ends;Decision;;;;355;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;How the fight ends;Draw;;;;3233;2026-07-12T02:20:08Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;How the fight ends;KO/TKO/DQ;;;;-213;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;How the fight ends;Submission;;;;1011;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Draw;;;;4900;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 1 by Decision;1;;;1011;2026-07-12T02:21:00Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 1 by Submission;1;;;2400;2026-07-12T02:20:38Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 1 to win;1;;;355;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 2 by Decision;2;;;567;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 2 by Submission;2;;;1329;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Kalshi;Method of victory;Fighter 2 to win;2;;;-104;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight goes to decision;No;;-474;2026-07-09T19:09:21Z;-424;2026-07-12T03:34:48Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight goes to decision;Yes;;350;2026-07-09T19:09:21Z;319;2026-07-12T03:34:48Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 2;No;;282;2026-07-09T19:09:21Z;293;2026-07-12T02:16:16Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 2;Yes;;-368;2026-07-09T19:09:21Z;-383;2026-07-12T02:16:16Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 3;No;;111;2026-07-09T19:09:21Z;124;2026-07-12T03:43:02Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 3;Yes;;-134;2026-07-09T19:09:21Z;-151;2026-07-12T03:43:02Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 4;No;;-167;2026-07-09T19:09:21Z;-149;2026-07-12T03:32:56Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 4;Yes;;137;2026-07-09T19:09:21Z;122;2026-07-12T03:32:56Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 5;No;;-311;2026-07-09T19:09:21Z;-258;2026-07-12T03:33:15Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fight starts round 5;Yes;;243;2026-07-09T19:09:21Z;206;2026-07-12T03:33:15Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by KO/TKO;No;1;-342;2026-07-09T19:09:21Z;-366;2026-07-12T03:42:35Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by KO/TKO;Yes;1;265;2026-07-09T19:09:21Z;282;2026-07-12T03:42:35Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by decision;No;1;-2500;2026-07-09T19:09:21Z;-1667;2026-07-12T03:37:50Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by decision;Yes;1;1062;2026-07-09T19:09:21Z;856;2026-07-12T03:37:50Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by submission;No;1;-10000;2026-07-09T19:09:21Z;-4545;2026-07-12T02:25:33Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win by submission;Yes;1;2187;2026-07-09T19:09:21Z;1703;2026-07-12T02:25:33Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win inside the distance;No;1;-286;2026-07-09T19:09:21Z;-395;2026-07-12T03:42:42Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 1 to win inside the distance;Yes;1;225;2026-07-09T19:09:21Z;300;2026-07-12T03:42:42Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by KO/TKO;No;2;-103;2026-07-09T19:09:21Z;117;2026-07-12T03:43:26Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by KO/TKO;Yes;2;-118;2026-07-09T19:09:21Z;-142;2026-07-12T03:43:26Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by decision;No;2;-952;2026-07-09T19:07:35Z;-735;2026-07-12T03:36:59Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by decision;Yes;2;600;2026-07-09T19:07:35Z;495;2026-07-12T03:36:59Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by submission;No;2;-2941;2026-07-09T19:09:21Z;-1562;2026-07-12T03:43:22Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win by submission;Yes;2;1293;2026-07-09T19:09:21Z;907;2026-07-12T03:43:22Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win inside the distance;No;2;125;2026-07-09T19:09:21Z;146;2026-07-12T03:44:02Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Pinnacle;Fighter 2 to win inside the distance;Yes;2;-152;2026-07-09T19:09:21Z;-179;2026-07-12T03:44:02Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Polymarket;Fight goes the distance;No;;;;-376;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Polymarket;Fight goes the distance;Yes;;;;355;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Polymarket;Method of victory;Fighter 1 to win;1;;;317;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;Polymarket;Method of victory;Fighter 2 to win;2;;;-117;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Fight goes the distance;No;;;;-650;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Fight goes the distance;Yes;;;;375;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Draw;;;;3500;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 1 by Decision;1;;;1500;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 1 by Submission;1;;;2500;2026-07-12T02:21:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 1 to win;1;240;2026-06-29T01:21:45Z;275;2026-07-12T02:20:07Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 2 by Decision;2;;;475;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 2 by Submission;2;;;850;2026-07-12T02:20:06Z
+401867788;2026-07-11;UFC 329: McGregor vs. Holloway 2;Conor McGregor;Max Holloway;theScore;Method of victory;Fighter 2 to win;2;-120;2026-06-29T01:21:45Z;-140;2026-07-12T02:20:07Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Fight goes the distance;No;;-560;2026-11-10T14:17:21Z;-530;2026-11-15T02:20:17Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Fight goes the distance;Yes;;350;2026-11-10T14:17:21Z;330;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;How the fight ends;Decision;;380;2026-11-10T14:17:21Z;350;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;How the fight ends;KO/TKO/DQ;;-278;2026-11-10T14:17:21Z;-265;2026-11-15T02:24:24Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;How the fight ends;Submission;;350;2026-11-10T14:17:21Z;360;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Method of victory;Draw;;3500;2026-11-10T14:17:21Z;3500;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Method of victory;Fighter 1 to win;1;750;2026-11-10T14:17:21Z;700;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Method of victory;Fighter 2 by Decision;2;850;2026-11-10T14:17:21Z;800;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Method of victory;Fighter 2 by Submission;2;525;2026-11-10T14:17:21Z;525;2026-11-15T02:26:06Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;BetRivers;Method of victory;Fighter 2 to win;2;330;2026-11-10T14:17:21Z;360;2026-11-15T02:20:02Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Fight goes the distance;No;;;;-650;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Fight goes the distance;Yes;;;;400;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;How the fight ends;Decision;;;;400;2026-11-15T02:22:36Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;How the fight ends;Draw;;6000;2026-11-11T03:42:06Z;6000;2026-11-15T02:24:59Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;How the fight ends;KO/TKO/DQ;;;;-275;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;How the fight ends;Submission;;;;330;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Method of victory;Draw;;;;6000;2026-11-15T02:20:02Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Method of victory;Fighter 1 by Submission;1;;;1200;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Method of victory;Fighter 1 to win;1;;;-110;2026-11-15T02:20:06Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Method of victory;Fighter 2 by Submission;2;;;450;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Caesars;Method of victory;Fighter 2 to win;2;;;275;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Fight goes the distance;No;;;;-650;2026-11-15T02:20:17Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Fight goes the distance;Yes;;;;400;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 1 by Decision;1;;;750;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;100;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 1 by Submission;1;;;1200;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 2 by Decision;2;;;900;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;330;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;DraftKings;Method of victory;Fighter 2 by Submission;2;;;450;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Fight goes the distance;No;;;;-590;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Fight goes the distance;Yes;;;;390;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;How the fight ends;Decision;;;;380;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;How the fight ends;KO/TKO/DQ;;;;-210;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;How the fight ends;Submission;;;;390;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Draw;;;;5000;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 1 by Decision;1;750;2026-11-10T16:32:20Z;700;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 1 by KO/TKO/DQ;1;115;2026-11-10T16:32:20Z;105;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 1 by Submission;1;1500;2026-11-10T16:32:20Z;1400;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 2 by Decision;2;;;950;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 2 by KO/TKO/DQ;2;330;2026-11-10T16:32:20Z;370;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;FanDuel;Method of victory;Fighter 2 by Submission;2;;;500;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Hard Rock;Fight goes the distance;No;;;;-525;2026-11-15T02:20:17Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Hard Rock;Fight goes the distance;Yes;;;;325;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Hard Rock;Method of victory;Draw;;;;4000;2026-11-15T02:25:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Hard Rock;Method of victory;Fighter 1 to win;1;;;700;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Hard Rock;Method of victory;Fighter 2 to win;2;;;800;2026-11-15T02:25:07Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Fight goes the distance;No;;;;-426;2026-11-15T02:20:17Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Fight goes the distance;Yes;;;;400;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;How the fight ends;Decision;;;;426;2026-11-15T02:23:08Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;How the fight ends;Draw;;;;4900;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;How the fight ends;KO/TKO/DQ;;;;-186;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;How the fight ends;Submission;;;;426;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Draw;;;;4900;2026-11-15T02:21:13Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 1 by Decision;1;;;733;2026-11-15T02:20:05Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;113;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 1 by Submission;1;;;1900;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 2 by Decision;2;;;1329;2026-11-15T02:22:45Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;426;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Kalshi;Method of victory;Fighter 2 by Submission;2;;;525;2026-11-15T02:20:16Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight goes to decision;No;;-490;2026-11-12T18:20:12Z;-500;2026-11-15T03:00:23Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight goes to decision;Yes;;361;2026-11-12T18:20:12Z;366;2026-11-15T03:00:23Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight starts round 2;No;;106;2026-11-12T17:55:20Z;101;2026-11-15T03:02:18Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight starts round 2;Yes;;-129;2026-11-12T17:55:20Z;-122;2026-11-15T03:02:18Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight starts round 3;No;;-291;2026-11-12T18:20:12Z;-297;2026-11-15T02:55:58Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fight starts round 3;Yes;;229;2026-11-12T18:20:12Z;233;2026-11-15T02:55:58Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by KO/TKO;No;1;-133;2026-11-12T18:20:12Z;-101;2026-11-15T03:10:08Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by KO/TKO;Yes;1;110;2026-11-12T18:20:12Z;-120;2026-11-15T03:10:08Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by decision;No;1;-1333;2026-11-12T18:20:12Z;-1010;2026-11-15T03:06:44Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by decision;Yes;1;750;2026-11-12T18:20:12Z;626;2026-11-15T03:06:44Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by submission;No;1;-4167;2026-11-12T17:55:20Z;-4000;2026-11-15T03:08:10Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win by submission;Yes;1;1300;2026-11-12T17:55:20Z;1280;2026-11-15T03:08:10Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win inside the distance;No;1;-105;2026-11-12T18:20:12Z;-105;2026-11-15T03:04:54Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 1 to win inside the distance;Yes;1;-115;2026-11-12T18:20:12Z;-116;2026-11-15T03:04:54Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by KO/TKO;No;2;-441;2026-11-12T18:20:12Z;-472;2026-11-15T02:57:23Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by KO/TKO;Yes;2;330;2026-11-12T18:20:12Z;348;2026-11-15T02:57:23Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by decision;No;2;-1818;2026-11-12T18:20:12Z;-1724;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by decision;Yes;2;898;2026-11-12T18:20:12Z;875;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by submission;No;2;-775;2026-11-12T18:20:12Z;-613;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win by submission;Yes;2;515;2026-11-12T18:20:12Z;431;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win inside the distance;No;2;-200;2026-11-12T18:20:12Z;-232;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Pinnacle;Fighter 2 to win inside the distance;Yes;2;163;2026-11-12T18:20:12Z;187;2026-11-15T02:57:55Z
+401922640;2026-11-14;UFC 334: Gane vs. Hokit;Uroš Medić;Kevin Holland;Polymarket;Fight goes the distance;Yes;;;;108;2026-11-12T12:37:34Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Fight goes the distance;No;;;;-800;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Fight goes the distance;Yes;;;;450;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;How the fight ends;Decision;;;;450;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;How the fight ends;KO/TKO/DQ;;;;-700;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;How the fight ends;Submission;;;;900;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Draw;;;;5000;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 1 by Decision;1;;;1100;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;175;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 1 by KO/TKO/DQ or Submission;1;150;2026-11-18T16:07:34Z;150;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 1 by Submission;1;;;1600;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 2 by Decision;2;;;800;2026-11-21T19:20:50Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;-130;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 2 by KO/TKO/DQ or Submission;2;-135;2026-11-18T16:07:34Z;-135;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetMGM;Method of victory;Fighter 2 by Submission;2;;;1700;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Fight goes the distance;No;;-835;2026-11-17T14:47:43Z;-835;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Fight goes the distance;Yes;;460;2026-11-17T14:47:43Z;460;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;How the fight ends;Decision;;500;2026-11-17T15:00:40Z;500;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;How the fight ends;KO/TKO/DQ;;-770;2026-11-17T15:00:40Z;-770;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;How the fight ends;Submission;;1000;2026-11-17T15:00:40Z;1050;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Draw;;3300;2026-11-17T15:00:40Z;3300;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 1 by Decision;1;1100;2026-11-17T15:00:40Z;1200;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 1 by Submission;1;1600;2026-11-17T15:00:40Z;1700;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 1 to win;1;180;2026-11-17T15:00:40Z;210;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 2 by Decision;2;800;2026-11-17T15:00:40Z;800;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 2 by Submission;2;1600;2026-11-17T15:00:40Z;1600;2026-11-21T19:20:30Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;BetRivers;Method of victory;Fighter 2 to win;2;-110;2026-11-17T15:00:40Z;-127;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Fight goes the distance;No;;;;-750;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Fight goes the distance;Yes;;;;450;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 1 by Decision;1;;;1100;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 1 by KO/TKO/DQ;1;160;2026-11-17T19:36:39Z;215;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 1 by Submission;1;;;2000;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 2 by Decision;2;;;800;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 2 by KO/TKO/DQ;2;-115;2026-11-17T19:36:39Z;-135;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;DraftKings;Method of victory;Fighter 2 by Submission;2;;;1800;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Fight goes the distance;No;;;;-770;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Fight goes the distance;Yes;;;;470;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;How the fight ends;Decision;;;;480;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;How the fight ends;KO/TKO/DQ;;;;-450;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;How the fight ends;Submission;;;;1200;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Draw;;;;5000;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 1 by Decision;1;;;1200;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 1 by KO/TKO/DQ;1;;;230;2026-11-21T19:21:23Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 1 by Submission;1;;;2000;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 2 by Decision;2;;;800;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 2 by KO/TKO/DQ;2;;;-125;2026-11-21T19:20:38Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;FanDuel;Method of victory;Fighter 2 by Submission;2;;;2000;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Hard Rock;Fight goes the distance;No;;;;-850;2026-11-21T19:20:37Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Hard Rock;Fight goes the distance;Yes;;;;450;2026-11-21T19:20:06Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Hard Rock;Method of victory;Draw;;;;5000;2026-11-21T19:20:29Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight goes to decision;No;;-685;2026-11-19T21:54:02Z;-769;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight goes to decision;Yes;;470;2026-11-19T21:54:02Z;513;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 2;No;;196;2026-11-19T23:54:22Z;194;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 2;Yes;;-244;2026-11-19T23:54:22Z;-243;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 3;No;;-125;2026-11-19T23:54:22Z;-110;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 3;Yes;;103;2026-11-19T23:54:22Z;-110;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 4;No;;-235;2026-11-19T23:54:22Z;-220;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 4;Yes;;189;2026-11-19T23:54:22Z;178;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 5;No;;-417;2026-11-19T23:54:22Z;-455;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fight starts round 5;Yes;;314;2026-11-19T23:54:22Z;338;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by KO/TKO;No;1;-223;2026-11-19T21:54:02Z;-230;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by KO/TKO;Yes;1;180;2026-11-19T21:54:02Z;185;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by decision;No;1;-4167;2026-11-19T21:54:02Z;-3030;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by decision;Yes;1;1300;2026-11-19T21:54:02Z;1155;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by submission;No;1;-10000;2026-11-19T21:54:02Z;-5556;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win by submission;Yes;1;1968;2026-11-19T21:54:02Z;1671;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win inside the distance;No;1;-186;2026-11-19T21:54:02Z;-234;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 1 to win inside the distance;Yes;1;152;2026-11-19T21:54:02Z;188;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by KO/TKO;No;2;-110;2026-11-19T21:23:17Z;114;2026-11-21T20:35:10Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by KO/TKO;Yes;2;-110;2026-11-19T21:23:17Z;-138;2026-11-21T20:35:10Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by decision;No;2;-1639;2026-11-19T21:54:02Z;-1538;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by decision;Yes;2;849;2026-11-19T21:54:02Z;813;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by submission;No;2;-10000;2026-11-19T21:54:02Z;-10000;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win by submission;Yes;2;1968;2026-11-19T21:54:02Z;1968;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win inside the distance;No;2;103;2026-11-19T21:54:02Z;110;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Pinnacle;Fighter 2 to win inside the distance;Yes;2;-125;2026-11-19T21:54:02Z;-133;2026-11-21T20:36:09Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Polymarket;Fight goes the distance;No;;;;-567;2026-11-21T19:20:07Z
+401922277;2026-11-21;UFC Fight Night: Procházka vs. Stirling;Jiří Procházka;Navajo Stirling;Polymarket;Fight goes the distance;Yes;;;;567;2026-11-21T19:20:06Z
