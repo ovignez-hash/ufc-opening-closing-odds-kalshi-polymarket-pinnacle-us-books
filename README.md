@@ -71,17 +71,17 @@ Kalshi and Polymarket prices are written as American odds; their implied probabi
 
 | Source | First closing price | Fights with a closing moneyline |
 |---|---|---:|
-| DraftKings | May 9, 2020 | 2,916 |
-| Caesars | May 9, 2020 | 1,520 |
-| BetMGM | July 11, 2020 | 1,490 |
-| Pinnacle | January 16, 2021 | 3,095 |
-| FanDuel | January 15, 2022 | 2,079 |
-| BetRivers | January 15, 2022 | 1,991 |
-| Fanatics | July 9, 2022 | 473 |
-| theScore | April 27, 2024 | 584 |
-| Hard Rock | March 22, 2025 | 638 |
-| Kalshi | July 11, 2026 | 243 |
-| Polymarket | July 11, 2026 | 230 |
+| DraftKings | May 9, 2020 | 2,909 |
+| Caesars | May 9, 2020 | 1,502 |
+| BetMGM | July 11, 2020 | 1,483 |
+| Pinnacle | January 16, 2021 | 3,081 |
+| FanDuel | January 15, 2022 | 2,075 |
+| BetRivers | January 15, 2022 | 1,986 |
+| Fanatics | July 9, 2022 | 469 |
+| theScore | April 27, 2024 | 586 |
+| Hard Rock | March 22, 2025 | 633 |
+| Kalshi | July 11, 2026 | 241 |
+| Polymarket | July 11, 2026 | 229 |
 
 Year-by-year coverage of every source, opening and closing, is in the README.
 
@@ -89,9 +89,9 @@ Year-by-year coverage of every source, opening and closing, is in the README.
 
 ## Said plainly
 
-- **Pinnacle starts in January 2021**: the 2020 fights carry the US books only. Pinnacle opens a median 12.6 days before its close and closes a median 1 minute before the fight.
-- **Most US closing prices are snapshots of the market taken at the start of that part of the card**: a median 77 minutes before the fight at DraftKings, 68 at FanDuel, 814 at BetMGM. The time columns show it fight by fight.
-- **The opening price of the US books is the first line published for the fight**, in the columns of the book that published it only: DraftKings has one on 1,017 fights, Pinnacle on 3,091.
+- **Pinnacle starts in January 2021**: the 2020 fights carry the US books only. Pinnacle opens a median 12.8 days before its close and closes a median 1 minute before the fight.
+- **Most US closing prices are snapshots of the market taken at the start of that part of the card**: a median 79 minutes before the fight at DraftKings, 70 at FanDuel, 833 at BetMGM. The time columns show it fight by fight.
+- **The opening price of the US books is the first line published for the fight**, in the columns of the book that published it only: DraftKings has one on 1,018 fights, Pinnacle on 3,095.
 - **Coverage has gaps**: BetMGM covers 14% of the 2022 fights and 2% of 2023, Caesars 4% of 2022 and none of 2023, Fanatics none in 2023 and 2024, theScore 2% in 2025.
 - **Kalshi and Polymarket start on 11 July 2026**, on about 9 fights in 10 since then.
 - **18 fights carry no price at all**: 17 in 2020 and one late change of opponent in 2026.
